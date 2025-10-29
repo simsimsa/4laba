@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour appversion="7.1.11" start="node2" apprev="21010" hassounds="1">
+  <panorama id="node2">
+    <input overlap="1" leveltilesize="510" levelingroll="-11.199999999999999" levelbiashidpi="1.000" levelingpitch="-37" levelbias="0.400" height="1344" width="1344" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level preload="0" predecode="0" height="1344" width="1344"/>
+      <level preload="0" predecode="0" height="672" width="672"/>
+      <level preload="1" predecode="1" height="336" width="336"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="45" fovmode="2">
+      <start pan="0" tilt="0" fov="100" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fovfisheye="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata nodeid="node2" title="" customnodeid="" info="" author="" heading="45" copyright="" description="" comment="" datetime="28.10.2025 17:31" source="" longitude="30.296056" altitude="10.54" tags="" latitude="59.929469"/>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label bordercolor="0x000000" background="1" backgroundcolor="0xffffff" border="1" backgroundalpha="1" enabled="1" textcolor="0x000000" borderalpha="1" wordwrap="1" height="20" textalpha="1" borderradius="1" width="180"/>
+      <polystyle handcursor="1" bordercolor="0x0000ff" mode="0" backgroundcolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098"/>
+      <polyhotspot url="{node4}" id="Poly01" title="Кошачий двор" description="" target="">
+        <polystring>-267.92/6.43|-268.83/-7.7|-282.03/-7.35|-281.49/7.81</polystring>
+      </polyhotspot>
+      <polyhotspot url="{node5}" id="Poly02" title="Дерево" description="" target="">
+        <polystring>-327.02/-9.42|-5.48/-9.63|-4.44/10.62|-326.23/11.49</polystring>
+      </polyhotspot>
+    </hotspots>
+    <media>
+      <sound id="_background" pan="-1.000" pansize="10.000" mode="0" level="0.500" tilt="-1.000" tiltsize="10.000" nodechangekeep="1" field="90.000" ambientlevel="0.000" startmutedmobile="0" loop="1">
+        <source url="media/gromkij_rington_na_zvonok_telefona.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomoutpause="1" zoomafteroutfov="40" softedge="0" zoomfov="40" zoomspeed="2" delay="none" enabled="1" zoomout="0" blendtime="1" type="crossdissolve" zoomafterinfov="140" zoomin="0" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control sensitivity="8" zoomcentercursor="1" dblclickfullscreen="0" invertwheel="0" contextfullscreen="1" lockedmouse="0" rubberband="0" lockedwheel="0" speedwheel="1" invertcontrol="1" lockedkeyboardzoom="0" contextprojections="0" hideabout="0" contextvr="1" lockedkeyboard="0" simulatemass="1"/>
+  </panorama>
+  <panorama id="node4">
+    <input overlap="1" leveltilesize="510" levelingroll="-3" levelbiashidpi="1.000" levelingpitch="1" levelbias="0.400" height="1344" width="1344" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level preload="0" predecode="0" height="1344" width="1344"/>
+      <level preload="0" predecode="0" height="672" width="672"/>
+      <level preload="1" predecode="1" height="336" width="336"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="45" fovmode="2">
+      <start pan="0" tilt="0" fov="100" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fovfisheye="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata nodeid="node4" title="" customnodeid="" info="" author="" heading="45" copyright="" description="" comment="" datetime="28.10.2025 17:21" source="" longitude="30.295653" altitude="11.70" tags="" latitude="59.930231"/>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label bordercolor="0x000000" background="1" backgroundcolor="0xffffff" border="1" backgroundalpha="1" enabled="1" textcolor="0x000000" borderalpha="1" wordwrap="1" height="20" textalpha="1" borderradius="1" width="180"/>
+      <polystyle handcursor="1" bordercolor="0x0000ff" mode="0" backgroundcolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098"/>
+      <polyhotspot url="{node3}" id="Poly01" title="Окно" description="" target="">
+        <polystring>-335.89/59.28|-339.33/33.22|-36.96/30.09|-40.94/54.26</polystring>
+      </polyhotspot>
+      <polyhotspot url="{node2}" id="Poly02" title="Дворик с Екатериной" description="" target="">
+        <polystring>-267.31/-3.99|-266.92/18.61|-290.98/21.04|-275.25/-2.37|-272.64/-3.11</polystring>
+      </polyhotspot>
+    </hotspots>
+    <media>
+      <sound id="_background" pan="-1.000" pansize="10.000" mode="0" level="0.500" tilt="-1.000" tiltsize="10.000" nodechangekeep="1" field="90.000" ambientlevel="0.000" startmutedmobile="0" loop="1">
+        <source url="media/gromkij_rington_na_zvonok_telefona.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomoutpause="1" zoomafteroutfov="40" softedge="0" zoomfov="40" zoomspeed="2" delay="none" enabled="1" zoomout="0" blendtime="1" type="crossdissolve" zoomafterinfov="140" zoomin="0" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control sensitivity="8" zoomcentercursor="1" dblclickfullscreen="0" invertwheel="0" contextfullscreen="1" lockedmouse="0" rubberband="0" lockedwheel="0" speedwheel="1" invertcontrol="1" lockedkeyboardzoom="0" contextprojections="0" hideabout="0" contextvr="1" lockedkeyboard="0" simulatemass="1"/>
+  </panorama>
+  <panorama id="node3">
+    <input overlap="1" leveltilesize="510" levelingroll="1.6000000000000001" levelbiashidpi="1.000" levelingpitch="-10" levelbias="0.400" height="1344" width="1344" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level preload="0" predecode="0" height="1344" width="1344"/>
+      <level preload="0" predecode="0" height="672" width="672"/>
+      <level preload="1" predecode="1" height="336" width="336"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="67.5" fovmode="2">
+      <start pan="0" tilt="0" fov="100" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fovfisheye="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata nodeid="node3" title="" customnodeid="" info="" author="" heading="67.5" copyright="" description="" comment="" datetime="28.10.2025 17:29" source="" longitude="30.295542" altitude="11.67" tags="" latitude="59.929867"/>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label bordercolor="0x000000" background="1" backgroundcolor="0xffffff" border="1" backgroundalpha="1" enabled="1" textcolor="0x000000" borderalpha="1" wordwrap="1" height="20" textalpha="1" borderradius="1" width="180"/>
+      <polystyle handcursor="1" bordercolor="0x0000ff" mode="0" backgroundcolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098"/>
+      <hotspot url="" id="Point01" skinid="ht_url" pan="-71.48" title="" description="" target="_blank" tilt="-51.04"/>
+      <polyhotspot url="{node4}" id="Poly01" title="Кошачий двор" description="" target="">
+        <polystring>-77.76/-49.61|-296.75/-31.29|-320.43/-3.15|-58.33/-8.66</polystring>
+      </polyhotspot>
+    </hotspots>
+    <media>
+      <sound id="_background" pan="-1.000" pansize="10.000" mode="0" level="0.500" tilt="-1.000" tiltsize="10.000" nodechangekeep="1" field="90.000" ambientlevel="0.000" startmutedmobile="0" loop="1">
+        <source url="media/gromkij_rington_na_zvonok_telefona.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomoutpause="1" zoomafteroutfov="40" softedge="0" zoomfov="40" zoomspeed="2" delay="none" enabled="1" zoomout="0" blendtime="1" type="crossdissolve" zoomafterinfov="140" zoomin="0" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control sensitivity="8" zoomcentercursor="1" dblclickfullscreen="0" invertwheel="0" contextfullscreen="1" lockedmouse="0" rubberband="0" lockedwheel="0" speedwheel="1" invertcontrol="1" lockedkeyboardzoom="0" contextprojections="0" hideabout="0" contextvr="1" lockedkeyboard="0" simulatemass="1"/>
+  </panorama>
+  <panorama id="node5">
+    <input overlap="1" leveltilesize="510" levelingroll="-3.8999999999999999" levelbiashidpi="1.000" levelingpitch="0.40000000000000002" levelbias="0.400" height="1344" width="1344" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level preload="0" predecode="0" height="1344" width="1344"/>
+      <level preload="0" predecode="0" height="672" width="672"/>
+      <level preload="1" predecode="1" height="336" width="336"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="45" fovmode="2">
+      <start pan="0" tilt="0" fov="100" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fovfisheye="360" fovstereographic="330" scaletofit="1" tilt="90" fov="140"/>
+    </view>
+    <userdata nodeid="node5" title="" customnodeid="" info="" author="" heading="45" copyright="" description="" comment="" datetime="28.10.2025 17:33" source="" longitude="30.295944" altitude="11.75" tags="" latitude="59.929558"/>
+    <hotspots smoothmovement="0" wordwrap="1" height="20" width="180">
+      <label bordercolor="0x000000" background="1" backgroundcolor="0xffffff" border="1" backgroundalpha="1" enabled="1" textcolor="0x000000" borderalpha="1" wordwrap="1" height="20" textalpha="1" borderradius="1" width="180"/>
+      <polystyle handcursor="1" bordercolor="0x0000ff" mode="0" backgroundcolor="0x0000ff" borderalpha="1" backgroundalpha="0.25098"/>
+      <polyhotspot url="{node2}" id="Poly01" title="Екатерина" description="" target="">
+        <polystring>-139.46/15.53|-142.14/-9.38|-166.42/-10.97|-174.64/22.01</polystring>
+      </polyhotspot>
+      <polyhotspot url="{node4}" id="Poly02" title="Кошачий двор" description="" target="">
+        <polystring>-230.51/11.71|-230.49/-2.14|-241.7/-2.52|-241.16/13.51</polystring>
+      </polyhotspot>
+    </hotspots>
+    <media>
+      <sound id="_background" pan="-1.000" pansize="10.000" mode="0" level="0.500" tilt="-1.000" tiltsize="10.000" nodechangekeep="1" field="90.000" ambientlevel="0.000" startmutedmobile="0" loop="1">
+        <source url="media/gromkij_rington_na_zvonok_telefona.mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomoutpause="1" zoomafteroutfov="40" softedge="0" zoomfov="40" zoomspeed="2" delay="none" enabled="1" zoomout="0" blendtime="1" type="crossdissolve" zoomafterinfov="140" zoomin="0" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control sensitivity="8" zoomcentercursor="1" dblclickfullscreen="0" invertwheel="0" contextfullscreen="1" lockedmouse="0" rubberband="0" lockedwheel="0" speedwheel="1" invertcontrol="1" lockedkeyboardzoom="0" contextprojections="0" hideabout="0" contextvr="1" lockedkeyboard="0" simulatemass="1"/>
+  </panorama>
+  <masternode>
+    <userdata copyright="" title="" description="" comment="" author="" tags=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+</tour>
